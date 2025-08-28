@@ -1,0 +1,65 @@
+/* Import font vintage dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+
+body {
+  font-family: 'Special Elite', cursive;
+  background-color: #fdf6e3; /* krem jadul */
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+}
+
+header {
+  text-align: center;
+  padding: 2rem;
+  background-color: #eee8d5;
+  border-bottom: 2px solid #7c5e3c;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin: 0;
+  color: #7c5e3c;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+  color: #555;
+}
+
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem;
+}
+
+section {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px dashed #7c5e3c;
+}
+
+h2 {
+  color: #7c5e3c;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+p, li {
+  font-size: 1.1rem;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 1.5rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #eee8d5;
+  font-size: 0.9rem;
+  border-top: 2px solid #7c5e3c;
+}
